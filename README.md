@@ -13,8 +13,11 @@ LikeC4 1.62.0 с двумя исправлениями, отправленным
 
 ```sh
 brew tap DenisMayorko/tap
+brew trust denismayorko/tap
 brew install DenisMayorko/tap/likec4-patched
 ```
+
+В Homebrew 7 сторонние tap-и нужно явно пометить доверенными; без `brew trust` установка остановится с ошибкой «Refusing to load formula from untrusted tap».
 
 Формула ставит бинарник `likec4`. Если раньше стояли core-формула `likec4` или npm-пакет `likec4`, их нужно убрать:
 
